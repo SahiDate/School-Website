@@ -4,9 +4,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Us | Greenfield Public School</title>
+  <title>Contact Us | South Indian English School</title>
   <meta name="description"
-    content="Get in touch with Greenfield Public School, Surat. Find our campus address, contact details, map location, and send us an inquiry.">
+    content="Get in touch with South Indian English School, Surat. Find our campus address, contact details, map location, and send us an inquiry.">
   <!-- Bootstrap 5 CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <!-- Bootstrap Icons -->
@@ -20,10 +20,11 @@
   <!-- Sticky Navbar -->
   <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
     <div class="container">
-      <a class="navbar-brand" href="index.html">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="logo.jpeg" alt="SIES Logo" width="60" height="auto" class="me-3">
         <div class="d-inline-block align-top">
-          <span class="fs-4">Greenfield Public School</span>
-          <span class="navbar-brand-tagline">Knowledge, Character, Excellence</span>
+          <span class="fs-4">South Indian English School</span>
+          <span class="navbar-brand-tagline">SIES - Diva(Thane)</span>
         </div>
       </a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
@@ -93,7 +94,8 @@
               </div>
               <div>
                 <h5 class="mb-1 text-primary fw-bold">Campus Address</h5>
-                <p class="text-muted small mb-0">Greenfield Campus, Bandra West, Mumbai, Maharashtra - 400050</p>
+                <p class="text-muted small mb-0">South Indian English School Campus, Bandra West, Mumbai, Maharashtra -
+                  400050</p>
               </div>
             </div>
 
@@ -240,8 +242,10 @@
   <section class="p-0 border-top" style="position:relative;">
 
     <!-- Map overlay label -->
-    <div style="position:absolute;top:18px;left:50%;transform:translateX(-50%);z-index:10;background:rgba(26,60,110,0.92);color:#fff;padding:8px 22px;border-radius:30px;font-family:'Poppins',sans-serif;font-size:0.85rem;font-weight:600;letter-spacing:0.5px;box-shadow:0 4px 16px rgba(0,0,0,0.18);pointer-events:none;">
-      <i class="bi bi-geo-alt-fill me-1" style="color:#f4a623;"></i> Greenfield Campus &mdash; Bandra West, Mumbai
+    <div
+      style="position:absolute;top:18px;left:50%;transform:translateX(-50%);z-index:10;background:rgba(26,60,110,0.92);color:#fff;padding:8px 22px;border-radius:30px;font-family:'Poppins',sans-serif;font-size:0.85rem;font-weight:600;letter-spacing:0.5px;box-shadow:0 4px 16px rgba(0,0,0,0.18);pointer-events:none;">
+      <i class="bi bi-geo-alt-fill me-1" style="color:#f4a623;"></i> South Indian English School Campus &mdash; Bandra
+      West, Mumbai
     </div>
 
     <!-- Map container rendered by Google Maps JS API -->
@@ -261,13 +265,13 @@
           center: schoolLocation,
           mapTypeId: 'roadmap',
           styles: [
-            { elementType: 'geometry',        stylers: [{ color: '#f0f4f8' }] },
-            { elementType: 'labels.text.fill',stylers: [{ color: '#1a3c6e' }] },
-            { featureType: 'road',            elementType: 'geometry', stylers: [{ color: '#ffffff' }] },
-            { featureType: 'road',            elementType: 'geometry.stroke', stylers: [{ color: '#d6e0f0' }] },
-            { featureType: 'water',           elementType: 'geometry', stylers: [{ color: '#b3cde8' }] },
-            { featureType: 'poi.park',        elementType: 'geometry', stylers: [{ color: '#c8e6c9' }] },
-            { featureType: 'poi.school',      elementType: 'geometry', stylers: [{ color: '#fff9c4' }] },
+            { elementType: 'geometry', stylers: [{ color: '#f0f4f8' }] },
+            { elementType: 'labels.text.fill', stylers: [{ color: '#1a3c6e' }] },
+            { featureType: 'road', elementType: 'geometry', stylers: [{ color: '#ffffff' }] },
+            { featureType: 'road', elementType: 'geometry.stroke', stylers: [{ color: '#d6e0f0' }] },
+            { featureType: 'water', elementType: 'geometry', stylers: [{ color: '#b3cde8' }] },
+            { featureType: 'poi.park', elementType: 'geometry', stylers: [{ color: '#c8e6c9' }] },
+            { featureType: 'poi.school', elementType: 'geometry', stylers: [{ color: '#fff9c4' }] },
             { featureType: 'transit.station', elementType: 'geometry', stylers: [{ color: '#dce8f5' }] }
           ],
           disableDefaultUI: false,
@@ -291,7 +295,7 @@
         const marker = new google.maps.Marker({
           position: schoolLocation,
           map: map,
-          title: 'Greenfield Public School',
+          title: 'South Indian English School',
           icon: svgMarker,
           animation: google.maps.Animation.DROP
         });
@@ -300,7 +304,7 @@
         const infoContent = `
           <div style="font-family:'Inter',sans-serif;padding:4px 6px;max-width:240px;">
             <h6 style="color:#1a3c6e;font-family:'Poppins',sans-serif;font-weight:700;margin:0 0 6px;">
-              🏫 Greenfield Public School
+              🏫 South Indian English School
             </h6>
             <p style="margin:0 0 4px;font-size:0.8rem;color:#444;">
               <strong>📍</strong> Bandra West, Mumbai, Maharashtra – 400050
@@ -329,9 +333,9 @@
 
     <!-- Load Google Maps JS API (replace YOUR_API_KEY with real key for production) -->
     <script
-      src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap&loading=async"
+      src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBbA-5qtaPlfw7wGvUQmsi2v3dFEWz-AyA&callback=initMap&loading=async"
       async defer>
-    </script>
+      </script>
 
   </section>
 
@@ -340,8 +344,8 @@
     <div class="container">
       <div class="row g-4">
         <div class="col-lg-4 col-md-6">
-          <h5 class="text-white mb-3">Greenfield Public School</h5>
-          <p class="small text-white-50">Established in 1999, Greenfield Public School is a premier co-educational
+          <h5 class="text-white mb-3">South Indian English School</h5>
+          <p class="small text-white-50">Established in 1999, South Indian English School is a premier co-educational
             institution affiliated with the CBSE Board. We are committed to nurturing future leaders through holistic
             education.</p>
           <p class="small text-white-50 mb-0">Affiliation No: 430123 | School Code: 10123</p>
@@ -366,17 +370,17 @@
         <div class="col-lg-4 col-md-6">
           <h5 class="text-white mb-3">Contact Info</h5>
           <ul class="list-unstyled small text-white-50">
-            <li class="mb-2"><i class="bi bi-geo-alt-fill text-accent me-2"></i> Greenfield Campus, Bandra West,
+            <li class="mb-2"><i class="bi bi-geo-alt-fill text-accent me-2"></i> South Indian English School Campus,
+              Bandra West,
               Mumbai, Maharashtra - 400050</li>
             <li class="mb-2"><i class="bi bi-telephone-fill text-accent me-2"></i> +91 98765 43210</li>
-            <li class="mb-2"><i class="bi bi-envelope-fill text-accent me-2"></i> info@greenfieldschool.edu.in</li>
+            <li class="mb-2"><i class="bi bi-envelope-fill text-accent me-2"></i> info@siesschool.edu.in</li>
             <li><i class="bi bi-clock-fill text-accent me-2"></i> Office Hours: Mon - Sat, 8:00 AM - 2:00 PM</li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom mt-5 text-center small text-white-50">
-        <p class="mb-0">&copy; 2026 Greenfield Public School. All rights reserved. Built for Classes 1 to 10. CBSE
-          Affiliation.</p>
+        <p class="mb-0">&copy; 2026 South Indian English School. All rights reserved.</p>
       </div>
     </div>
   </footer>
